@@ -1,0 +1,10 @@
+**/.dart_tool/
+**/build/
+**/node_modules/
+**/.wrangler/
+**/.env
+**/config.h
+**/local.properties
+**/key.properties
+*.keystore
+*.jks

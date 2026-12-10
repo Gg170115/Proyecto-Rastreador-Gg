@@ -1,0 +1,1 @@
+ALTER TABLE reporting ADD COLUMN traffic_requests INTEGER CHECK (traffic_requests BETWEEN 0 AND 9007199254740991);
